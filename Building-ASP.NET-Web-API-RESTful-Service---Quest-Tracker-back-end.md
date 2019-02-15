@@ -1,0 +1,1 @@
+After I finished Setting up ASP.NET Identity, I started building the data structure, data access layer, repository pattern, and controller methods for the Task-based Quest Tracker Web API back-end service.
